@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.send.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "xpowerclient.refmap.json",
+  "mixins": [
+    "MixinAbstractClientPlayer",
+    "MixinAbstractContainerScreen",
+    "MixinButton",
+    "MixinCamera",
+    "MixinClientPacketListener",
+    "MixinConnection",
+    "MixinEntity",
+    "MixinGameRenderer",
+    "MixinGui",
+    "MixinItemInHandRenderer",
+    "MixinKeyboardHandler",
+    "MixinKeyboardInput",
+    "MixinLevelRenderer",
+    "MixinLivingEntity",
+    "MixinLocalPlayer",
+    "MixinMinecraft",
+    "MixinMultiPlayerGameMode",
+    "MixinParticleEngine",
+    "MixinPlayer",
+    "MixinPlayerRenderer",
+    "MixinScreen",
+    "MixinTimer",
+    "MixinItem",
+    "MixinLivingEntityRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

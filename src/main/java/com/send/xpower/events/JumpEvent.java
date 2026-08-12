@@ -1,0 +1,20 @@
+package com.send.xpower.events;
+
+
+import com.send.xpower.events.event.Event;
+
+public class JumpEvent extends Event {
+   private float yaw;
+
+   public void setYaw(float yaw) {
+      this.yaw = yaw;
+   }
+
+   public float getYaw() {
+      return this.yaw;
+   }
+
+   public JumpEvent(float yaw) {
+      this.yaw = yaw;
+   }
+}
